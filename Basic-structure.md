@@ -111,7 +111,7 @@ This style refers to the map style that we want to display. This is not the same
 Define where you want the view of the map to be centered. Input the latitude, longitude of the desired location.
 
 ### zoom
-Set the default zoom level of the map. Refer to [this page as a guide to zoom levels](http://wiki.openstreetmap.org/wiki/Zoom_levels) 
+Set the default zoom level of the map. Refer to this page as a [guide to zoom levels](http://wiki.openstreetmap.org/wiki/Zoom_levels) 
 
 ### bearing
 Bearing refers to the orientation of the map. Its values range from 0 to 360 and relate to the degrees on a compass.
