@@ -130,15 +130,15 @@ Add live realtime data
 
 ##Map Animations
 
-Camera Options
+[Camera Options](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pitch
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pitch](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#pitch-link)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bearing
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Bearing](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#bearing-link)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Center
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Center](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#center-link)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Zoom
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Zoom](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#zoom-link)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Around
 
