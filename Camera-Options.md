@@ -17,10 +17,12 @@ The default value is 0(North)
 Pitch refers to the camera angle from which the map is being viewed. The values range from 0 to 90. a pitch of 90 means that the camera is directly overhead and provides a top view of the map. As the values keep reducing, the camera angle comes closer and closer to the ground. This is especially useful when using maps with 3D buildings.
 
 
-### pitch
+### center
 Pitch refers to the camera angle from which the map is being viewed. The values range from 0 to 90. a pitch of 90 means that the camera is directly overhead and provides a top view of the map. As the values keep reducing, the camera angle comes closer and closer to the ground. This is especially useful when using maps with 3D buildings.
 
 
-### pitch
+### zoom
 Pitch refers to the camera angle from which the map is being viewed. The values range from 0 to 90. a pitch of 90 means that the camera is directly overhead and provides a top view of the map. As the values keep reducing, the camera angle comes closer and closer to the ground. This is especially useful when using maps with 3D buildings.
 
+### around
+Pitch refers to the camera angle from which the map is being viewed. The values range from 0 to 90. a pitch of 90 means that the camera is directly overhead and provides a top view of the map. As the values keep reducing, the camera angle comes closer and closer to the ground. This is especially useful when using maps with 3D buildings.
