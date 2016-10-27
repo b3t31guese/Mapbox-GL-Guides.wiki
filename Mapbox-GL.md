@@ -1,3 +1,6 @@
+Mapbox GL JS is a JavaScript library that uses WebGL to render interactive maps from vector tiles and Mapbox styles. This library is what enables the display on maps on web pages and allows customizations. Given below is a list of the diferent elements and features of the Mapbox GL JS library.
+
+
 
 ##Styles
 
