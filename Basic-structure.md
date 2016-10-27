@@ -27,7 +27,7 @@
 ```
 <script>
 
-mapboxgl.accessToken = '<Access Token>';
+mapboxgl.accessToken = '< Access Token >';
 var map = new mapboxgl.Map({
     container: 'map', // container id
     style: 'mapbox://styles/mapbox/streets-v9', //stylesheet location
@@ -78,11 +78,15 @@ Within the [body ](http://www.w3schools.com/tags/tag_body.asp) tag, we need to a
 
 ## Step 4 - Setting the mapbox access token
 
-'mapboxgl.accessToken = '<Access Token>';'
+(Note - Step 4 and 5 will be nested under a script tag)
+
+'mapboxgl.accessToken = < Access Token >;'
 
 To access the map, we must set the access token unique to each individual user which is available [here](https://www.mapbox.com/studio/). Read more about access tokens [here](https://www.mapbox.com/help/define-access-token/).
 
 ## Step 5 - Create an instance of the map as a Javascript object
+
+(Note - Step 4 and 5 will be nested under a script tag)
 
 Now that our HTML page has been prepped to display the map, we now need to actually create an instance of the map as a [Javascript Object](http://www.w3schools.com/js/js_objects.asp) with our desired specifications.
 
