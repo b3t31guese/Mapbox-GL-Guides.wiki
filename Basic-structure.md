@@ -78,7 +78,7 @@ Within the [body ](http://www.w3schools.com/tags/tag_body.asp) tag, we need to a
 
 ## Step 4 - Create an instance of the map as a Javascript object
 
-Now that our HTML page has been prepped to display the map, we now need to actually create an instance of the map as a Javascript object with our desired specifications.
+Now that our HTML page has been prepped to display the map, we now need to actually create an instance of the map as a [Javascript Object](http://www.w3schools.com/js/js_objects.asp) with our desired specifications.
 
 ```
 <script>
