@@ -113,21 +113,6 @@ Define where you want the view of the map to be centered. Input the latitude, lo
 ### zoom
 Set the default zoom level of the map. Refer to this page as a [guide to zoom levels](http://wiki.openstreetmap.org/wiki/Zoom_levels) 
 
-### bearing
-Bearing refers to the orientation of the map. Its values range from 0 to 360 and relate to the degrees on a compass.
-
-0 - North
-
-90 - East
-
-180 - South
-
-270 - West
-
-The default value is 0(North)
-
-### pitch
-Pitch refers to the camera angle from which the map is being viewed. The values range from 0 to 90. a pitch of 90 means that the camera is directly overhead and provides a top view of the map. As the values keep reducing, the camera angle comes closer and closer to the ground. This is especially useful when using maps with 3D buildings.
 
 ### Additional Parameters
 These are the most commonly used parameters. A complete list of parameters is avaialable [here](https://www.mapbox.com/mapbox-gl-js/api/#Map).
