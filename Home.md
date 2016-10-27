@@ -1,0 +1,3 @@
+Welcome to the Mapbox-GL-Guides wiki!
+
+This wiki aims to document every Mapbox GL example with an up close look on whats going on under the hood. This will help newbies get oriented with the code and quickly edit and modify the code to create their own maps.
