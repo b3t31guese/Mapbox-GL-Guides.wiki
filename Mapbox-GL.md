@@ -132,15 +132,15 @@ Add live realtime data
 
 [Camera Options](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pitch](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#pitch-link)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Pitch](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Bearing](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#bearing-link)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Bearing](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Center](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#center-link)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Center](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Zoom](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#zoom-link)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Zoom](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Around](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options#around-link)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Around](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Camera-Options)
 
 Animation Options
 
