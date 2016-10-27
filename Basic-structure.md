@@ -131,3 +131,6 @@ Pitch refers to the camera angle from which the map is being viewed. The values 
 
 ### Additional Parameters
 These are the most commonly used parameters. A complete list of parameters is avaialable [here](https://www.mapbox.com/mapbox-gl-js/api/#Map).
+
+
+This should get you up and running with a map displayed on the screen. 
