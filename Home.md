@@ -10,7 +10,7 @@ What is [Mapbox](#)?
 
 What is [Mapbox API](#)?
 
-What is [Mapbox GL](#)?
+What is [Mapbox GL](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Mapbox-GL)?
 
 [Using Leaflet Mapbox](https://www.mapbox.com/help/mapboxjs-a-leaflet-plugin/)
 
