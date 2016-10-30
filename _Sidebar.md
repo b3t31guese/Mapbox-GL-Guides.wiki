@@ -4,17 +4,19 @@
 
 [Getting Started](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Basic-structure)
 
-Working with data 
+[Working with data](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/working-with-data) 
 
-User Interaction 
+[User Interaction](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/user-interaction) 
 
-Map Styling 
+[Map Styling](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/map-styling) 
 
-Plugins and APIs 
+[Plugins](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/APIs) 
 
-Data Visualization 
+[APIs](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/APIs) 
 
-3D Maps 
+[Data Visualization](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/data-visualization) 
+
+[3D Maps](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/3D-maps) 
 
 
 [Mapbox GL](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Mapbox-GL)
