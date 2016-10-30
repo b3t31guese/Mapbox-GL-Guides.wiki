@@ -8,21 +8,3 @@
 
 
 
-
-  Pre-requisites 
-
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mandatory 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Open Street Map 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mapping Guidelines
- 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML & CSS 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Javascript 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Recommended 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JQuery 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Leaflet 
