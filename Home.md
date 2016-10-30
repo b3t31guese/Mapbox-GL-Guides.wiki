@@ -2,16 +2,110 @@ Welcome to the Mapbox-GL-Guides wiki!
 
 This wiki aims to document every Mapbox GL example with an up close look on whats going on under the hood. This will help newbies get oriented with the code and quickly edit and modify the code to create their own maps.
 
-
 What is [Mapbox](#)?
-
-[Leaflet](#)
-
-
-What is [Mapbox API](#)?
 
 What is [Mapbox GL](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Mapbox-GL)?
 
-[Using Leaflet Mapbox](https://www.mapbox.com/help/mapboxjs-a-leaflet-plugin/)
+## Contents
 
-[Mapbox examples](#)
+###Pre-requisites 
+####&emsp;&emsp;Mandatory 
+
+&emsp;&emsp;&emsp;Open Street Map 
+
+&emsp;&emsp;&emsp;OSM Mapping Guidelines 
+
+&emsp;&emsp;&emsp;HTML & CSS 
+
+&emsp;&emsp;&emsp;Javascript 
+####&emsp;&emsp;Recommended 
+
+&emsp;&emsp;&emsp;JQuery 
+
+&emsp;&emsp;&emsp;Leaflet 
+
+###Getting Started 
+
+###Working with data 
+####&emsp;&emsp;External tile sources 
+
+&emsp;&emsp;&emsp;Vector 
+
+&emsp;&emsp;&emsp;Data 
+
+&emsp;&emsp;&emsp;Base map 
+
+&emsp;&emsp;&emsp;Raster(Base map) 
+
+&emsp;&emsp;&emsp;Live streaming data 
+
+&emsp;&emsp;&emsp;Web Map Service (WMS) 
+
+####&emsp;&emsp;Local tile sources 
+
+&emsp;&emsp;&emsp;JQuery 
+
+&emsp;&emsp;&emsp;Javascript 
+
+###User Interaction 
+&emsp;&emsp;&emsp;Events 
+
+###Map Styling 
+&emsp;&emsp;&emsp;Mapbox Studio 
+
+&emsp;&emsp;&emsp;Styles 
+
+&emsp;&emsp;&emsp;Layers 
+
+&emsp;&emsp;&emsp;Overlays 
+
+&emsp;&emsp;&emsp;Map Controls 
+
+&emsp;&emsp;&emsp;Map Animations 
+
+###Plugins and APIs 
+####&emsp;&emsp;Plugins 
+
+&emsp;&emsp;&emsp;Geocoder 
+
+&emsp;&emsp;&emsp;Draw 
+
+&emsp;&emsp;&emsp;Compare 
+
+&emsp;&emsp;&emsp;Browser Support 
+
+&emsp;&emsp;&emsp;Drive 
+
+&emsp;&emsp;&emsp;Leaflet 
+
+####&emsp;&emsp;APIs 
+
+&emsp;&emsp;&emsp;Mapbox API 
+
+&emsp;&emsp;&emsp;Distance API 
+
+&emsp;&emsp;&emsp;Directions API 
+
+&emsp;&emsp;&emsp;User Interaction 
+
+&emsp;&emsp;&emsp;Events 
+
+
+###Data Visualization 
+
+&emsp;&emsp;&emsp;Heat Map 
+
+&emsp;&emsp;&emsp;Chloropleth Map 
+
+&emsp;&emsp;&emsp;Data driven point mapping 
+
+&emsp;&emsp;&emsp;Data Filters 
+
+&emsp;&emsp;&emsp;Highlight similar data 
+
+&emsp;&emsp;&emsp;Clusters 
+
+###3D Maps 
+&emsp;&emsp;&emsp;3D indoor mapping 
+
+&emsp;&emsp;&emsp;3D buildings 
