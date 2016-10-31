@@ -8,7 +8,7 @@ What is [Mapbox GL](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Mapbox-G
 
 ## Contents
 
-###Pre-requisites 
+###[Pre-requisites](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/prerequisites)
 ####&emsp;&emsp;[Mandatory](#) 
 
 &emsp;&emsp;&emsp;[Open Street Map](#) 
@@ -106,6 +106,6 @@ What is [Mapbox GL](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Mapbox-G
 &emsp;&emsp;&emsp;[Clusters](#) 
 
 ###[3D Maps](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/3dmaps) 
-&emsp;&emsp;&emsp;3D indoor mapping 
+&emsp;&emsp;&emsp;[3D indoor mapping](#) 
 
 &emsp;&emsp;&emsp;[3D buildings](#) 
