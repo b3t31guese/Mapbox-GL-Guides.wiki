@@ -1,6 +1,6 @@
 Welcome to the Mapbox-GL-Guides wiki!
 
-This wiki aims to document every Mapbox GL example with an up close look on whats going on under the hood. This will help newbies get oriented with the code and quickly edit and modify the code to create their own maps.
+This wiki aims to document every Mapbox GL example with an up close look on whats going on under the hood. The wiki is intended to serve as a code cheatsheet as well as a quick reference guide.
 
 What is [Mapbox](#)?
 
@@ -9,103 +9,103 @@ What is [Mapbox GL](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/Mapbox-G
 ## Contents
 
 ###Pre-requisites 
-####&emsp;&emsp;Mandatory 
+####&emsp;&emsp;[Mandatory](#) 
 
-&emsp;&emsp;&emsp;Open Street Map 
+&emsp;&emsp;&emsp;[Open Street Map](#) 
 
-&emsp;&emsp;&emsp;OSM Mapping Guidelines 
+&emsp;&emsp;&emsp;[OSM Mapping Guidelines](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/osm-mapping-guidelines) 
 
-&emsp;&emsp;&emsp;HTML & CSS 
+&emsp;&emsp;&emsp;[HTML & CSS](#) 
 
-&emsp;&emsp;&emsp;Javascript 
-####&emsp;&emsp;Recommended 
+&emsp;&emsp;&emsp;[Javascript](#) 
+####&emsp;&emsp;[Recommended](#) 
 
-&emsp;&emsp;&emsp;JQuery 
+&emsp;&emsp;&emsp;[JQuery](#) 
 
-&emsp;&emsp;&emsp;Leaflet 
+&emsp;&emsp;&emsp;[Leaflet](#) 
 
-###Getting Started 
+###[Getting Started](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/getting-started) 
 
-###Working with data 
-####&emsp;&emsp;External tile sources 
+###[Working with data](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/working-with-data) 
 
-&emsp;&emsp;&emsp;Vector 
+####&emsp;&emsp;[External tile sources](#) 
 
-&emsp;&emsp;&emsp;Data 
+&emsp;&emsp;&emsp;[Vector](#) 
 
-&emsp;&emsp;&emsp;Base map 
+&emsp;&emsp;&emsp;[Data](#) 
 
-&emsp;&emsp;&emsp;Raster(Base map) 
+&emsp;&emsp;&emsp;[Base map](#) 
 
-&emsp;&emsp;&emsp;Live streaming data 
+&emsp;&emsp;&emsp;[Raster(Base map)](#) 
 
-&emsp;&emsp;&emsp;Web Map Service (WMS) 
+&emsp;&emsp;&emsp;[Live streaming data](#) 
 
-####&emsp;&emsp;Local tile sources 
+&emsp;&emsp;&emsp;[Web Map Service (WMS)](#) 
 
-&emsp;&emsp;&emsp;JQuery 
+####&emsp;&emsp;[Local tile sources](#) 
 
-&emsp;&emsp;&emsp;Javascript 
+&emsp;&emsp;&emsp;[JQuery](#) 
 
-###User Interaction 
-&emsp;&emsp;&emsp;Events 
+&emsp;&emsp;&emsp;[Javascript](#) 
 
-###Map Styling 
-&emsp;&emsp;&emsp;Mapbox Studio 
+###[User Interaction](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/user-interaction) 
+&emsp;&emsp;&emsp;[Events](#) 
 
-&emsp;&emsp;&emsp;Styles 
+###[Map Styling](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/map-styling) 
+&emsp;&emsp;&emsp;[Mapbox Studio](#) 
 
-&emsp;&emsp;&emsp;Layers 
+&emsp;&emsp;&emsp;[Styles](#) 
 
-&emsp;&emsp;&emsp;Overlays 
+&emsp;&emsp;&emsp;[Layers](#) 
 
-&emsp;&emsp;&emsp;Map Controls 
+&emsp;&emsp;&emsp;[Overlays](#) 
 
-&emsp;&emsp;&emsp;Map Animations 
+&emsp;&emsp;&emsp;[Map Controls](#) 
 
-###Plugins and APIs 
-####&emsp;&emsp;Plugins 
+&emsp;&emsp;&emsp;[Map Animations](#) 
 
-&emsp;&emsp;&emsp;Geocoder 
+###[Plugins](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/plugins) 
 
-&emsp;&emsp;&emsp;Draw 
+&emsp;&emsp;&emsp;[Geocoder](#) 
 
-&emsp;&emsp;&emsp;Compare 
+&emsp;&emsp;&emsp;[Draw](#) 
 
-&emsp;&emsp;&emsp;Browser Support 
+&emsp;&emsp;&emsp;[Compare](#) 
 
-&emsp;&emsp;&emsp;Drive 
+&emsp;&emsp;&emsp;[Browser Support](#) 
 
-&emsp;&emsp;&emsp;Leaflet 
+&emsp;&emsp;&emsp;[Drive](#) 
 
-####&emsp;&emsp;APIs 
+&emsp;&emsp;&emsp;[Leaflet](#) 
 
-&emsp;&emsp;&emsp;Mapbox API 
+###[APIs](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/apis) 
 
-&emsp;&emsp;&emsp;Distance API 
+&emsp;&emsp;&emsp;[Mapbox API](#) 
 
-&emsp;&emsp;&emsp;Directions API 
+&emsp;&emsp;&emsp;[Distance API](#) 
 
-&emsp;&emsp;&emsp;User Interaction 
+&emsp;&emsp;&emsp;[Directions API](#) 
 
-&emsp;&emsp;&emsp;Events 
+&emsp;&emsp;&emsp;[User Interaction](#) 
+
+&emsp;&emsp;&emsp;[Events](#) 
 
 
-###Data Visualization 
+###[Data Visualization](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/data-visualization) 
 
-&emsp;&emsp;&emsp;Heat Map 
+&emsp;&emsp;&emsp;[Heat Map](#) 
 
-&emsp;&emsp;&emsp;Chloropleth Map 
+&emsp;&emsp;&emsp;[Chloropleth Map](#) 
 
-&emsp;&emsp;&emsp;Data driven point mapping 
+&emsp;&emsp;&emsp;[Data driven point mapping](#) 
 
-&emsp;&emsp;&emsp;Data Filters 
+&emsp;&emsp;&emsp;[Data Filters](#) 
 
-&emsp;&emsp;&emsp;Highlight similar data 
+&emsp;&emsp;&emsp;[Highlight similar data](#) 
 
-&emsp;&emsp;&emsp;Clusters 
+&emsp;&emsp;&emsp;[Clusters](#) 
 
-###3D Maps 
+###[3D Maps](https://github.com/b3t31guese/Mapbox-GL-Guides/wiki/3dmaps) 
 &emsp;&emsp;&emsp;3D indoor mapping 
 
-&emsp;&emsp;&emsp;3D buildings 
+&emsp;&emsp;&emsp;[3D buildings](#) 
